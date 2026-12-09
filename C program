@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main()
+{
+    float p1,p2,p3,total;
+    int q1,q2,q3;
+
+    scanf("%f%d",&p1,&q1);
+    scanf("%f%d",&p2,&q2);
+    scanf("%f%d",&p3,&q3);
+
+    total = (p1*q1)+(p2*q2)+(p3*q3);
+
+    printf("Total Bill = %.2f",total);
+
+    return 0;
+}
