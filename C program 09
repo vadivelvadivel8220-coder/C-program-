@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int ch,stu,each,rem;
+
+    scanf("%d%d",&ch,&stu);
+
+    each = ch/stu;
+    rem = ch%stu;
+
+    printf("Each student gets = %d\n",each);
+    printf("Remaining chocolates = %d",rem);
+
+    return 0;
+}
